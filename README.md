@@ -54,7 +54,7 @@ Therefore, features in development or testing that cannot fit within a branch an
 | Partitions.ListPartitions     | RPC to list partitions                                                              | GA         |
 | Partitions.GetPartition       | RPC to get partition information                                                    | GA         |
 | Partition metrics exporter    | Metrics exporter to expose partition metrics on shared resources                    | Beta       |
-| Results.WatchResults          | Bi-directionnal RPC to subscribe to events on Results                               | WIP        |
+| Results.WatchResults          | Bi-directional RPC to subscribe to events on Results                                | WIP        |
 | Results.*                     | Service to create, download, list and upload results                                | GA         |
 | Sessions.*                    | Service to create, list, cancel, pause, resume, close etc sessions                  | GA         |
 | Submitter.*                   | Deprecated streamed service to create tasks and payloads altogether                 | Deprecated |
